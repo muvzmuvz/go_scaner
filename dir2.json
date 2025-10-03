@@ -1,0 +1,1850 @@
+[
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/accounts.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/admin.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/admin.php.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/config.yaml.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/wp-login.php.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/wp-admin.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/config.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/login.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/signup.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/panel.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/signin.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/cpanel.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/conf.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/user.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/logon.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/dashboard.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/config.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/login.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/panel.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/signin.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/signup.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/cpanel.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/user.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/conf.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/logon.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/dashboard.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/wp-login.php.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/config.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/panel.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/signin.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/signup.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/admin.html.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/wp-admin.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/user.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/conf.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/logon.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/dashboard.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/wp-login.php.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/setup.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/installer.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/install.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/admin.html.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/wp-admin.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/cpanel.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/backup.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/account.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/admin.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/accounts.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/config.yaml.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/users.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/admin.php.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/backups.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/old.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/test.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/dev.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/setup.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/install.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/installer.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/admin.html.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/login.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/accounts.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/account.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/admin.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/config.yaml.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/users.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/admin.php.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/backups.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/old.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/dev.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/test.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/setup.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/install.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/installer.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/settings.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/config.php.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/backup.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/graphql.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/account.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/.git.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/backups.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/server-status.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/old.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/.git/HEAD.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/users.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/test.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/dev.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/settings.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/.env.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/.gitignore.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/.git/config.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/config.php.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/staging.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/.vscode.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/backup.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/graphql.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/.idea.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/.git.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/composer.json.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/package.json.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/server-status.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/.gitignore.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/.env.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/settings.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/node_modules.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/yarn.lock.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/vendor.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/.git/HEAD.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/config.php.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/.git/config.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/staging.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/.vscode.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/upload.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/files.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/.idea.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/.gitignore.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/graphql.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/.env.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/package.json.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/.git.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/server-status.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/composer.json.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/images.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/vendor.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/img.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/.git/config.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/node_modules.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/files.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/yarn.lock.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/staging.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/uploads.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/.idea.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/assets.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/composer.json.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/package.json.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/css.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/static.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/fonts.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/img.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/vendor.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/images.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/node_modules.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/sitemap.xml.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/files.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/yarn.lock.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/robots.txt.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/upload.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/.vscode.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/.git/HEAD.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/js.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/search.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/uploads.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/assets.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/index.php.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/css.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/static.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/index.html.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/img.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/fonts.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/home.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/images.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/about.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/contact.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/sitemap.xml.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/robots.txt.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/js.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/uploads.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/css.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/search.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/assets.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/index.html.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/static.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/docs.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/fonts.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/documentation.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/index.php.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/home.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/about.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/contact.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/robots.txt.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/js.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/sitemap.xml.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/swagger.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/search.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/phpinfo.php.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/index.html.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/openapi.json.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/debug.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/docs.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/index.php.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/debug.php.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/about.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/home.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/contact.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/documentation.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/error.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/errors.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/403.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/upload.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/swagger.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/404.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/phpinfo.php.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/500.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/monitor.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/openapi.json.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/debug.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/logs.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/health.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/log.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/debug.php.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/documentation.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/private.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/docs.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/error.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/status.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/secret.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/swagger.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/phpinfo.php.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/500.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/openapi.json.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/debug.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/404.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/logs.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/monitor.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/log.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/health.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/keys.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/debug.php.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/private.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/error.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/status.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/metrics.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/secrets.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/secret.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/errors.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/403.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/key.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/tmp.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/500.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/monitor.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/temp.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/404.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/cache.php",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/logs.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/log.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/health.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/keys.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/status.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/private.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/secrets.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/secret.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/403.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/errors.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/key.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/tmp.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/temp.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/cache.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/keys.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/secrets.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/key.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/tmp.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/temp.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/cache.txt",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/metrics.html",
+    "code": 200,
+    "length": 75002
+  },
+  {
+    "mode": "dir",
+    "target": "https://juice-shop.herokuapp.com/",
+    "url": "https://juice-shop.herokuapp.com/metrics.txt",
+    "code": 200,
+    "length": 75002
+  }
+]

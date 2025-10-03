@@ -1,0 +1,8 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+table { border-collapse: collapse; }
+th, td { border-color: #e5e7eb; }
